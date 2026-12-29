@@ -35,6 +35,24 @@
       "duration_s": 86.4,
       "width": 1920,
       "height": 1080
+    },
+    {
+      "file": "shanjian-yiri-720p.mp4",
+      "source": "山涧一日-2K-final.mp4",
+      "sha256": "0835b6fe54473552635c9365558e4d0b6d5dd464157b9e1eb520fd9188d5d477",
+      "bytes": 66222560,
+      "duration_s": 150.1,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "file": "shanjian-yiri-1080p.mp4",
+      "source": "山涧一日-2K-final.mp4",
+      "sha256": "2ac8982a4a989d33162f6b91f2151df0a076e6d13f7e8b7815d3d93ea530a235",
+      "bytes": 84705974,
+      "duration_s": 150.1,
+      "width": 1920,
+      "height": 1080
     }
   ]
 }
