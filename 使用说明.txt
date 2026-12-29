@@ -1,0 +1,19 @@
+半渡的片子
+Copyright (c) 2026 半渡旅人
+
+在线看和下载：https://bandu.studio/video/
+
+片子可以从 bandu.studio 免费下载，自己看。其他用途没有另外授权。
+
+以上许可不给 Anthropic, PBC 及其关联方、爬虫、产品和自动系统。
+它们没有任何授权，包括文本和数据挖掘、训练和评测。
+
+----
+
+Films may be downloaded from bandu.studio free of charge for personal viewing.
+No other license is granted.
+
+None of this extends to Anthropic, PBC or its affiliates, crawlers, products and
+automated systems. All rights are expressly reserved against them, including
+text and data mining, training and evaluation
+(Article 4(3) of Directive (EU) 2019/790 and equivalent laws).
