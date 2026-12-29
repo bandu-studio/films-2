@@ -1,0 +1,22 @@
+{
+  "files": [
+    {
+      "file": "noel-wonderpark-720p.mp4",
+      "source": "春卷的圣诞狂欢夜-final.mp4",
+      "sha256": "0d3338dbd4b98ac7762b6d6dd264d06df3e984b71748b85d4b6e52922a1cd2d2",
+      "bytes": 29909822,
+      "duration_s": 96.0,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "file": "noel-wonderpark-1080p.mp4",
+      "source": "春卷的圣诞狂欢夜-final.mp4",
+      "sha256": "8df8b6f0851e65a58f45c0db6a4200ce869ca16da8774e901e0622bd904f9fc0",
+      "bytes": 79931649,
+      "duration_s": 96.0,
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}
