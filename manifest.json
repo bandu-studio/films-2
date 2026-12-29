@@ -17,6 +17,24 @@
       "duration_s": 96.0,
       "width": 1920,
       "height": 1080
+    },
+    {
+      "file": "christmas-stitch-720p.mp4",
+      "source": "圣诞树也怕冷-final.mp4",
+      "sha256": "4e29e3c5394dc1977ee6f49f0ad4c6b8181dbaf75818b3d440a207b39fe25798",
+      "bytes": 27960599,
+      "duration_s": 86.4,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "file": "christmas-stitch-1080p.mp4",
+      "source": "圣诞树也怕冷-final.mp4",
+      "sha256": "ae8e4525908dbf9c038a30efe014a74b53ec85ebca67174f004023defd7b4c33",
+      "bytes": 74512294,
+      "duration_s": 86.4,
+      "width": 1920,
+      "height": 1080
     }
   ]
 }
